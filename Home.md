@@ -8,8 +8,11 @@ python3 -m pip install --upgrade Pillow
 python3 -m pip install --upgrade librosa
 python3 -m pip install --upgrade pydub
 python3 -m pip install --upgrade moviepy
-python3 -m pip install --user numpy scipy matplotlib ipython jupyter pandas sympy nose
+python3 -m pip install --upgrade numpy scipy matplotlib ipython jupyter pandas sympy nose
 python3 -m pip install --upgrade pysndfx
 python3 -m pip install --upgrade pyopencl
+python3 -m pip install --upgrade scikit-learn
+python3 -m pip install --upgrade MulticoreTSNE
+python3 -m pip install --upgrade rasterfairy-py3
 ```
 
