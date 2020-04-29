@@ -14,5 +14,6 @@ python3 -m pip install --upgrade pyopencl
 python3 -m pip install --upgrade scikit-learn
 python3 -m pip install --upgrade MulticoreTSNE
 python3 -m pip install --upgrade rasterfairy-py3
+python3 -m pip install --upgrade pyyaml
 ```
 
